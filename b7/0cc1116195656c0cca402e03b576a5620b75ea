@@ -1,0 +1,45 @@
+LICENSE
+  6ad83267e7ea7ccd 1-21
+com.local.wired-wifi-failover.plist
+  6ad83267e7ea7ccd 1-47
+tests/test_failover.py
+  6ad83267e7ea7ccd 1-226
+install.sh
+  6ad83267e7ea7ccd 1-36
+README.md
+  6ad83267e7ea7ccd 1-83
+wired-wifi-failover.py
+  6ad83267e7ea7ccd 1-924
+.gitignore
+  6ad83267e7ea7ccd 1-5
+uninstall.sh
+  6ad83267e7ea7ccd 1-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.9.9",
+  "base_commit_sha": "b70cc1116195656c0cca402e03b576a5620b75ea",
+  "prompts": {
+    "6ad83267e7ea7ccd": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "f7e4e32f-7270-4825-952c-d6f0d1ca3ee6",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "liweixin <liweixin@cvte.com>",
+      "messages": [],
+      "total_additions": 1366,
+      "total_deletions": 0,
+      "accepted_lines": 1366,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.cvte.com/cas/90fb86cc7f4ef58b3e781b719f854c5c084021002e86797c10bb9c7f0ab93bec",
+      "token_usage": {
+        "input_tokens": 281437,
+        "output_tokens": 115700,
+        "cache_read_tokens": 13108308,
+        "cache_creation_tokens": null,
+        "total_cost": null
+      }
+    }
+  }
+}

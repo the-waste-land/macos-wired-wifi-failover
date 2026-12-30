@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.local.wired-wifi-failover</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/python3</string>
+    <string>/usr/local/libexec/wired-wifi-failover.py</string>
+    <string>--watch</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>ThrottleInterval</key>
+  <integer>10</integer>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>PYTHONUNBUFFERED</key>
+    <string>1</string>
+    <key>WWF_CHECK_INTERVAL</key>
+    <string>5</string>
+    <key>WWF_FAIL_THRESHOLD</key>
+    <string>2</string>
+    <key>WWF_RECOVER_THRESHOLD</key>
+    <string>12</string>
+    <key>WWF_FAILBACK_COOLDOWN</key>
+    <string>180</string>
+    <key>WWF_CIRCUIT_BREAKER_COUNT</key>
+    <string>3</string>
+    <key>WWF_TUN_APP</key>
+    <string>FlClash</string>
+    <key>WWF_TUN_CORE_PATTERN</key>
+    <string>FlClashCore</string>
+    <key>WWF_AUTO_RESTART_TUN_APP</key>
+    <string>1</string>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>/var/log/wired-wifi-failover.launchd.log</string>
+  <key>StandardErrorPath</key>
+  <string>/var/log/wired-wifi-failover.launchd.log</string>
+</dict>
+</plist>
